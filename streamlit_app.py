@@ -79,7 +79,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
 """, unsafe_allow_html=True)
 
 # ---------------- HEADER ----------------
-st.markdown("<h1>🤟 SignSpeak</h1>", unsafe_allow_html=True)
+st.markdown("<h1> SignSpeak</h1>", unsafe_allow_html=True)
 st.markdown(
     "<div class='subtitle'>Real-time sign language to text translator — powered by computer vision</div>",
     unsafe_allow_html=True
