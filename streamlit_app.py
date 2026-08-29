@@ -167,6 +167,6 @@ badges_html = "".join([f"<span class='sign-badge'>{s}</span>" for s in signs])
 st.markdown(f"<div class='badge-row'>{badges_html}</div>", unsafe_allow_html=True)
 
 st.markdown(
-    "<div class='footer-note'>Built for a 24-hour hackathon · Computer Vision + AI</div>",
+    "<div class='footer-note'>· Computer Vision + AI</div>",
     unsafe_allow_html=True
 )
