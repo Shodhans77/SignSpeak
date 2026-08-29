@@ -12,7 +12,7 @@ import av
 warnings.filterwarnings("ignore", category=UserWarning)
 
 st.set_page_config(page_title="SignSpeak", layout="centered")
-st.title("🤟 SignSpeak")
+st.title("SignSpeak")
 st.markdown("Real-time sign language to text translator — powered by computer vision.")
 
 # ---- Load model once ----
