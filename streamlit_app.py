@@ -11,7 +11,7 @@ import av
 
 warnings.filterwarnings("ignore", category=UserWarning)
 
-st.set_page_config(page_title="SignSpeak", page_icon="🤟", layout="centered")
+st.set_page_config(page_title="SignSpeak", page_icon="", layout="centered")
 
 # ---------------- CUSTOM STYLING ----------------
 st.markdown("""
